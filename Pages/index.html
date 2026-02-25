@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ministère du Développement Rural - RDC</title>
+
+
+    <link href="https://fonts.cdnfonts.com/css/montserrat" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="../logo-devrural-rdc.png" alt="Armoiries RDC" width="120" height="30%">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav navbar-center align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="missions.html">Missions</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="organisation.html" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Ministère
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4" aria-hidden="true">
+                                <path d="m6 9 6 6 6-6"></path>
+                            </svg>
+                        </a>
+                        <ul class="dropdown-menu shadow-sm border-0 mt-2" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="ministre.html">Le Ministre</a></li>
+                            <li><a class="dropdown-item" href="cabinet.html">Cabinet</a></li>
+                            <li><a class="dropdown-item" href="secretaire_general.html">Secrétariat Général</a>
+                            <li><a class="dropdown-item" href="organisation.html">Organisation</a></li>
+                    </li>
+                </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                <li class="nav-item"><a class="nav-link" href="actualites.html">Actualités</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="social-icons-nav d-none d-lg-flex">
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <div class="hero-label">République Démocratique du Congo</div>
+                    <h1 class="hero-title">
+                        Développement Rural<br>
+                        <span class="highlight">moteur du progrès national</span>
+                    </h1>
+                    <p class="hero-text">
+                        Concevoir, coordonner et conduire les politiques de développement des milieux ruraux et
+                        périurbains, pour l'amélioration durable du bien-être des populations.
+                    </p>
+                    <div class="hero-buttons d-flex gap-3 flex-wrap">
+                        <a href="missions.html" class="btn btn-primary-custom">Découvrir les missions</a>
+                        <a href="organisation.html" class="btn btn-outline-custom">Voir l'organisation</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <div class="image-display">
+                        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner image-carousel">
+                                <div class="carousel-item active">
+                                    <img src="../nord_ubangi.jpg" alt="Projet PREDIRE Gbadolite">
+                                    <div class="carousel-overlay">
+                                        <span class="carousel-tag">Développement</span>
+                                        <h3 class="carousel-title">Lancement du projet PREDIRE à Gbadolite</h3>
+                                        <div class="carousel-date">20 Février 2026</div>
+                                        <p class="carousel-description">Desserte en eau potable pour le Nord-Ubangi,
+                                            Sud-Ubangi et Mongala</p>
+                                    </div>
+                                    <div class="carousel-nav-button">
+                                        <i class="bi bi-chevron-left" data-bs-target="#heroCarousel"
+                                            data-bs-slide="prev"></i>
+                                        <span class="nav-divider"></span>
+                                        <i class="bi bi-chevron-right" data-bs-target="#heroCarousel"
+                                            data-bs-slide="next"></i>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="../bresil.jpg" alt="Mission Brésil">
+                                    <div class="carousel-overlay">
+                                        <span class="carousel-tag">Développement</span>
+                                        <h3 class="carousel-title">Mission officielle au Brésil : Routes agricoles</h3>
+                                        <div class="carousel-date">10 Février 2026</div>
+                                        <p class="carousel-description">Modernisation des infrastructures routières
+                                            agricoles pour l'interconnexion des provinces</p>
+                                    </div>
+                                    <div class="carousel-nav-button">
+                                        <i class="bi bi-chevron-left" data-bs-target="#heroCarousel"
+                                            data-bs-slide="prev"></i>
+                                        <span class="nav-divider"></span>
+                                        <i class="bi bi-chevron-right" data-bs-target="#heroCarousel"
+                                            data-bs-slide="next"></i>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="../haut_uele.jpg" alt="Haut-Uélé">
+                                    <div class="carousel-overlay">
+                                        <span class="carousel-tag">Gouvernance</span>
+                                        <h3 class="carousel-title">Échanges avec le Gouverneur du Haut-Uélé</h3>
+                                        <div class="carousel-date">5 Février 2026</div>
+                                        <p class="carousel-description">Routes de desserte agricole et accès à l'eau
+                                            potable au cœur des discussions</p>
+                                    </div>
+                                    <div class="carousel-nav-button">
+                                        <i class="bi bi-chevron-left" data-bs-target="#heroCarousel"
+                                            data-bs-slide="prev"></i>
+                                        <span class="nav-divider"></span>
+                                        <i class="bi bi-chevron-right" data-bs-target="#heroCarousel"
+                                            data-bs-slide="next"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-controls">
+                            <span class="indicator active" data-bs-target="#heroCarousel" data-bs-slide-to="0"></span>
+                            <span class="indicator" data-bs-target="#heroCarousel" data-bs-slide-to="1"></span>
+                            <span class="indicator" data-bs-target="#heroCarousel" data-bs-slide-to="2"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minister Section -->
+    <section class="minister-section py-5">
+        <div class="container py-lg-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 pe-lg-5">
+                    <h2 class="minister-title">S.E. Grégoire Mutshail Mutomb</h2>
+                    <p class="minister-subtitle mb-4">Ministre d’Etat</p>
+
+                    <div class="minister-text mb-4">
+                        <p class="mb-1">Le développement rural demeure l’un des plus grands défis du gouvernement de la
+                            République démocratique du Congo. Dans un pays où la majorité de la population vit en milieu
+                            rural, investir dans les villages, les territoires et les secteurs agricoles n’est pas un
+                            choix, mais une nécessité stratégique pour garantir la croissance inclusive et durable. </p>
+                        <p class="mb-0">Nous travaillons pour changer la situation de nos communautés rurales en
+                            améliorant les infrastructures de base : routes rurales, accès à l’eau potable,
+                            électrification rurale, centres de santé et écoles. Ces initiatives visent à désenclaver les
+                            villages et à stimuler l’économie locale. Investir dans le monde rural, c’est investir dans
+                            l’avenir de la nation.</p>
+                    </div>
+
+                    <blockquote class="minister-quote" style="display: none;">
+                        "Je prends l'engagement de continuer à œuvrer davantage pour le bien-<br>être de la population
+                        congolaise selon sa vision de la Couverture Santé<br>universelle."
+                    </blockquote>
+                </div>
+                <div class="col-lg-6">
+                    <img src="../ministre.jpg" alt="Grégoire Mutshail Mutomb" class="img-fluid minister-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Missions Section -->
+    <section class="page-header py-5" style="background: #274285;">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Nos Missions</div>
+                <h2 class="section-title" style="color: #fff;">Le Développement Rural</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="mission-card">
+                        <div class="mission-icon"><i class="bi bi-diagram-3"></i></div>
+                        <h3>Projets & Stratégies</h3>
+                        <p>Élaboration et suivi des politiques de développement rural pour une croissance nationale
+                            durable.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="mission-card">
+                        <div class="mission-icon"><i class="bi bi-people"></i></div>
+                        <h3>Encadrement Paysan</h3>
+                        <p>Organisation des ruraux en coopératives agricoles multisectorielles et associations
+                            productives.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="mission-card">
+                        <div class="mission-icon"><i class="bi bi-hammer"></i></div>
+                        <h3>Infrastructures de Base</h3>
+                        <p>Construction et réhabilitation des routes de desserte agricole et d'ouvrages communautaires.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="mission-card">
+                        <div class="mission-icon"><i class="bi bi-lightning"></i></div>
+                        <h3>Électrification Rurale</h3>
+                        <p>Développement progressif de l'accès à l'énergie dans les zones rurales et territoires cibles.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="mission-card">
+                        <div class="mission-icon"><i class="bi bi-water"></i></div>
+                        <h3>Hydraulique Rurale</h3>
+                        <p>Création de forages, aménagement des sources et accès étendu à l'eau potable.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="mission-card">
+                        <div class="mission-icon"><i class="bi bi-heart"></i></div>
+                        <h3>Bien-être Social</h3>
+                        <p>Promotion du soutien social par la sensibilisation, l'éducation et l'animation communautaire.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="missions.html" class="btn btn-primary-custom btn-lg">Voir toutes les missions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organisation Section -->
+    <section class="py-5" style="background: #fff;">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Organisation</div>
+                <h2 class="section-title">Organisation du ministère</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="org-card">
+                        <div class="org-icon"><i class="bi bi-person-badge"></i></div>
+                        <h3>Cabinet</h3>
+                        <p>Appui direct au Ministre et pilotage stratégique du ministère.</p>
+                        <a href="cabinet.html" class="org-link">En savoir plus →</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="org-card">
+                        <div class="org-icon"><i class="bi bi-building"></i></div>
+                        <h3>Secrétariat Général</h3>
+                        <p>Coordination des directions et suivi administratif central.</p>
+                        <a href="secretaire_general.html" class="org-link">En savoir plus →</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="org-card">
+                        <div class="org-icon"><i class="bi bi-graph-up-arrow"></i></div>
+                        <h3>Études & Planification</h3>
+                        <p>Planification stratégique et suivi-évaluation des programmes.</p>
+                        <a href="organisation.html#etudes" class="org-link">En savoir plus →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="organisation.html" class="btn btn-outline-custom"
+                    style="color: var(--bleu-fonce); border-color: var(--bleu-fonce);">Découvrir l'organisation
+                    complète</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="tricolor-bottom"></div>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-4">
+                        <img src="../logo_white.png" alt="RDC" width="80%" class="me-3">
+                    </div>
+                    <p style="opacity: 0.9; margin-bottom: 1.5rem;">
+                        Au service du développement des milieux ruraux et périurbains de la République Démocratique du
+                        Congo.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <div class="footer-title">Navigation</div>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="missions.html">Missions</a></li>
+                        <li><a href="organisation.html">Organisation</a></li>
+                        <li><a href="projets.html">Projets</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-6">
+                    <div class="footer-title">Directions</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Services Généraux</a></li>
+                        <li><a href="#">Développement Communautaire</a></li>
+                        <li><a href="#">Économie Rurale</a></li>
+                        <li><a href="#">Génie Rural</a></li>
+                        <li><a href="#">Inspection</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <div class="footer-title">Contact</div>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-geo-alt me-2"></i>Kinshasa-Gombe, RDC</li>
+                        <li><i class="bi bi-telephone me-2"></i>+243 840 018 006</li>
+                        <li><i class="bi bi-envelope me-2"></i>contact@devrural.gouv.cd</li>
+                        <li><a href="contact.html">Formulaire de contact →</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="mb-0">© 2025 Ministère du Développement Rural - République Démocratique du Congo. Tous droits
+                    réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Carousel initialization
+        const carouselElement = document.getElementById('heroCarousel');
+        const carousel = new bootstrap.Carousel(carouselElement, {
+            interval: 5000,
+            wrap: true
+        });
+
+        // Carousel indicators sync
+        const indicators = document.querySelectorAll('.indicator');
+
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                carousel.to(index);
+                indicators.forEach(ind => ind.classList.remove('active'));
+                indicator.classList.add('active');
+            });
+        });
+
+        carouselElement.addEventListener('slide.bs.carousel', (e) => {
+            indicators.forEach(ind => ind.classList.remove('active'));
+            indicators[e.to].classList.add('active');
+        });
+
+        // Custom navigation buttons
+        document.querySelectorAll('.carousel-nav-button i.bi-chevron-left').forEach(btn => {
+            btn.addEventListener('click', () => {
+                carousel.prev();
+            });
+        });
+
+        document.querySelectorAll('.carousel-nav-button i.bi-chevron-right').forEach(btn => {
+            btn.addEventListener('click', () => {
+                carousel.next();
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

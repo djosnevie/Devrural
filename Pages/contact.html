@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Ministère du Développement Rural RDC</title>
+    <link href="https://fonts.cdnfonts.com/css/montserrat" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="../logo.png" alt="logo" width="120" height="30"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav navbar-center align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="missions.html">Missions</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="organisation.html" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Ministère
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4" aria-hidden="true">
+                                <path d="m6 9 6 6 6-6"></path>
+                            </svg>
+                        </a>
+                        <ul class="dropdown-menu shadow-sm border-0 mt-2" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="ministre.html">Le Ministre</a></li>
+                            <li><a class="dropdown-item" href="cabinet.html">Cabinet</a></li>
+                            <li><a class="dropdown-item" href="secretaire_general.html">Secrétariat Général</a>
+                            <li><a class="dropdown-item" href="organisation.html">Organisation</a></li>
+                    </li>
+                </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                <li class="nav-item"><a class="nav-link" href="actualites.html">Actualités</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="social-icons-nav d-none d-lg-flex">
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html" style="color: rgba(255,255,255,.8);">Accueil</a>
+                    </li>
+                    <li class="breadcrumb-item active" style="color: var(--jaune-rdc);">Contact</li>
+                </ol>
+            </nav>
+            <h1>Nous Contacter</h1>
+            <p class="lead text-white" style="opacity:.95;">Écrivez‑nous pour toute information sur nos programmes</p>
+        </div>
+    </header>
+
+    <section class="py-5" style="background:#fff;">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-label">Contact</div>
+                    <h2 class="section-title" style="color: var(--bleu-gouv);">Écrivez‑nous</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <div class="contact-card">
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6"><label class="form-label">Nom</label><input type="text"
+                                        class="form-control" required></div>
+                                <div class="col-md-6"><label class="form-label">Prénom</label><input type="text"
+                                        class="form-control" required></div>
+                                <div class="col-md-6"><label class="form-label">Email</label><input type="email"
+                                        class="form-control" required></div>
+                                <div class="col-md-6"><label class="form-label">Téléphone</label><input type="tel"
+                                        class="form-control"></div>
+                                <div class="col-12"><label class="form-label">Objet</label><input type="text"
+                                        class="form-control" required></div>
+                                <div class="col-12"><label class="form-label">Message</label><textarea rows="5"
+                                        class="form-control" required></textarea></div>
+                            </div>
+                            <div class="mt-3"><button type="submit" class="btn btn-brand">Envoyer</button></div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="contact-card">
+                        <h5 class="fw-bold">Coordonnées</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Kinshasa-Gombe, RDC</li>
+                            <li class="mb-2"><i class="bi bi-telephone me-2"></i>+243 840 018 006</li>
+                            <li class="mb-2"><i class="bi bi-envelope me-2"></i>contact@devrural.gouv.cd</li>
+                        </ul>
+                        <hr>
+                        <h6 class="fw-bold">Horaires</h6>
+                        <p class="mb-0">Lun–Ven: 08h00–16h30</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="tricolor-bottom"></div>
+    <footer id="contact" class="pt-5">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-4">
+                        <img src="../logo_white.png" alt="RDC" width="80%" class="me-3">
+                    </div>
+                    <p style="opacity: 0.9; margin-bottom: 1.5rem;">
+                        Au service du développement des milieux ruraux et périurbains de la République Démocratique du
+                        Congo.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-title">Accès Rapide</div>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="missions.html">Missions</a></li>
+                        <li><a href="organisation.html">Organisation</a></li>
+                        <li><a href="projets.html">Projets</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-title">Enseignements</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Système éducatif</a></li>
+                        <li><a href="#">Calendrier scolaire</a></li>
+                        <li><a href="#">Programmes scolaires</a></li>
+                        <li><a href="#">Formation continue</a></li>
+                        <li><a href="#">Documentation</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-title">Liens Utiles</div>
+                    <ul class="footer-links">
+                        <li><a href="https://communication.gouv.cd/" target="_blank">Min. Communication</a></li>
+                        <li><a href="#">Présidence</a></li>
+                        <li><a href="#">Primature</a></li>
+                        <li><a href="#">Assemblée Nationale</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-light mt-4">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pb-4 small">
+                <div>© 2025 Ministère du Développement Rural — Mentions Légales</div>
+                <div class="d-flex gap-3"><a href="#" style="color: rgba(255,255,255,.8);">Accessibilité</a><a href="#"
+                        style="color: rgba(255,255,255,.8);">Cookies</a><a href="#"
+                        style="color: rgba(255,255,255,.8);">Confidentialité</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

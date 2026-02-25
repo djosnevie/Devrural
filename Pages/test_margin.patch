@@ -1,0 +1,8 @@
+--- /Users/mac/Documents/projets/Site_urban-main/Pages/style.css
++++ /Users/mac/Documents/projets/Site_urban-main/Pages/style.css
+@@ -163,3 +163,3 @@
+         display: block;
+         animation: dropFadeIn 0.3s ease forwards;
+-        margin-top: 15px; /* Added spacing to lower the dropdown */
++        margin-top: 20px; /* Added more spacing to lower the dropdown */
+     }

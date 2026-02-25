@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualités - Ministère du Développement Rural RDC</title>
+    <!-- Fonts & CSS -->
+    <link href="https://fonts.cdnfonts.com/css/montserrat" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="../logo.png" alt="logo" width="120" height="30"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav navbar-center align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="missions.html">Missions</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="organisation.html" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Ministère
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4" aria-hidden="true">
+                                <path d="m6 9 6 6 6-6"></path>
+                            </svg>
+                        </a>
+                        <ul class="dropdown-menu shadow-sm border-0 mt-2" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="ministre.html">Le Ministre</a></li>
+                            <li><a class="dropdown-item" href="cabinet.html">Cabinet</a></li>
+                            <li><a class="dropdown-item" href="secretaire_general.html">Secrétariat Général</a>
+                            <li><a class="dropdown-item" href="organisation.html">Organisation</a></li>
+                    </li>
+                </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                <li class="nav-item"><a class="nav-link active" href="actualites.html">Actualités</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="social-icons-nav d-none d-lg-flex">
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html" style="color: rgba(255,255,255,.8);">Accueil</a>
+                    </li>
+                    <li class="breadcrumb-item active" style="color: var(--jaune-rdc);">Actualités</li>
+                </ol>
+            </nav>
+            <h1>Dernières Actualités</h1>
+            <p class="lead text-white" style="opacity:.95;">Suivez les informations et actions du Développement Rural
+            </p>
+        </div>
+    </header>
+
+    <section class="py-5" style="background:#f8f9fa;">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12">
+                    <h2 class="section-title" style="color: var(--bleu-fonce); margin-bottom:20px; font-size:2.5rem;">
+                        Actualités</h2>
+                </div>
+            </div>
+
+            <!-- Filter Navigation -->
+            <div class="filter-nav">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="gouvernance">Gouvernance</button>
+                <button class="filter-btn" data-filter="agriculture">Agriculture</button>
+                <button class="filter-btn" data-filter="developpement">Développement</button>
+                <button class="filter-btn" data-filter="education">Éducation</button>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 news-item" data-category="developpement">
+                    <article class="news-card h-100">
+                        <img class="news-thumb" src="../nord_ubangi.jpg" alt="Projet PREDIRE Gbadolite">
+                        <div class="news-card-content">
+                            <div class="news-card-header">
+                                <span class="badge-cat">Développement</span>
+                                <div class="news-meta">
+                                    <i class="bi bi-calendar3"></i>
+                                    <span>20 Février 2026</span>
+                                </div>
+                            </div>
+                            <h3 class="news-card-title">Lancement du projet PREDIRE à Gbadolite (Nord-Ubangi)</h3>
+                            <p class="news-card-description">Le Ministre Mutshail Mutomb lance le Programme PREDIRE pour
+                                la desserte en eau potable dans les provinces du Nord-Ubangi, Sud-Ubangi et Mongala.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-3 news-item" data-category="developpement">
+                    <article class="news-card h-100">
+                        <img class="news-thumb" src="../bresil.jpg" alt="Routes agricoles Brésil">
+                        <div class="news-card-content">
+                            <div class="news-card-header">
+                                <span class="badge-cat">Développement</span>
+                                <div class="news-meta">
+                                    <i class="bi bi-calendar3"></i>
+                                    <span>10 Février 2026</span>
+                                </div>
+                            </div>
+                            <h3 class="news-card-title">Mission officielle au Brésil : Modernisation des routes
+                                agricoles</h3>
+                            <p class="news-card-description">Le Ministre d'État Grégoire Mutshail Mutomb étudie la
+                                modernisation des infrastructures routières pour l'interconnexion des provinces.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-3 news-item" data-category="developpement">
+                    <article class="news-card h-100">
+                        <img class="news-thumb" src="../kasai.jpg" alt="Inauguration PRISE">
+                        <div class="news-card-content">
+                            <div class="news-card-header">
+                                <span class="badge-cat">Développement</span>
+                                <div class="news-meta">
+                                    <i class="bi bi-calendar3"></i>
+                                    <span>20 Janvier 2026</span>
+                                </div>
+                            </div>
+                            <h3 class="news-card-title">Inauguration d'infrastructures au Kasaï Oriental</h3>
+                            <p class="news-card-description">Dans le cadre du projet PRISE, le Ministre a inauguré des
+                                systèmes d'eau potable, une école moderne et un centre de santé.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-3 news-item" data-category="gouvernance">
+                    <article class="news-card h-100">
+                        <img class="news-thumb" src="../haut_uele.jpg" alt="Rencontre Gouverneur">
+                        <div class="news-card-content">
+                            <div class="news-card-header">
+                                <span class="badge-cat">Gouvernance</span>
+                                <div class="news-meta">
+                                    <i class="bi bi-calendar3"></i>
+                                    <span>5 Février 2026</span>
+                                </div>
+                            </div>
+                            <h3 class="news-card-title">Échanges stratégiques avec le Gouverneur du Haut-Uélé</h3>
+                            <p class="news-card-description">Discussions fructueuses sur l'état des routes de desserte
+                                agricole et l'accès à l'eau potable dans la province.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="tricolor-bottom"></div>
+    <footer id="contact" class="pt-5">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-4">
+                        <img src="../logo_white.png" alt="RDC" width="80%" class="me-3">
+                    </div>
+                    <p style="opacity: 0.9; margin-bottom: 1.5rem;">
+                        Au service du développement des milieux ruraux et périurbains de la République Démocratique du
+                        Congo.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-title">Accès Rapide</div>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="missions.html">Missions</a></li>
+                        <li><a href="organisation.html">Organisation</a></li>
+                        <li><a href="projets.html">Projets</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-title">Enseignements</div>
+                    <ul class="footer-links">
+                        <li><a href="#">Système éducatif</a></li>
+                        <li><a href="#">Calendrier scolaire</a></li>
+                        <li><a href="#">Programmes scolaires</a></li>
+                        <li><a href="#">Formation continue</a></li>
+                        <li><a href="#">Documentation</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-title">Liens Utiles</div>
+                    <ul class="footer-links">
+                        <li><a href="https://communication.gouv.cd/" target="_blank">Min. Communication</a></li>
+                        <li><a href="#">Présidence</a></li>
+                        <li><a href="#">Primature</a></li>
+                        <li><a href="#">Assemblée Nationale</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-light mt-4">
+            <div class="d-flex flex-column flex-md-row justify-content-center align-items-center pb-4 small">
+                <div>© 2025 Ministère du Développement Rural — Mentions Légales</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const newsItems = document.querySelectorAll('.news-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function () {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+
+                const filterValue = this.getAttribute('data-filter');
+
+                // Filter news items
+                newsItems.forEach(item => {
+                    if (filterValue === 'all') {
+                        item.classList.remove('hidden');
+                    } else {
+                        const itemCategory = item.getAttribute('data-category');
+                        if (itemCategory === filterValue) {
+                            item.classList.remove('hidden');
+                        } else {
+                            item.classList.add('hidden');
+                        }
+                    }
+                });
+
+                // Smooth scroll to news section
+                document.querySelector('.filter-nav').scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'nearest'
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
